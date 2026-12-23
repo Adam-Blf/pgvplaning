@@ -29,6 +29,7 @@ import { useTeam } from '@/contexts/team-context';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { authFetch } from '@/lib/auth-fetch';
+import { Link } from '@/i18n/routing';
 
 const exportCards = [
   {

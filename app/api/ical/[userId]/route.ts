@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCalendarData } from '@/lib/utils';
 
-export async function GET(req: NextRequest, { params }: { params: { userId: string } }) {
-  const { userId } = params;
+export async function GET(req: NextRequest, { params }: { params: Promise<{ userId: string }> }) {
+  const { userId } = await params;
   // Récupérer les données calendrier pour l'utilisateur
   const events = await getCalendarData(userId); // Adapter pour fetch réel
   let ics = 'BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Absencia//WebCalendar//FR\n';

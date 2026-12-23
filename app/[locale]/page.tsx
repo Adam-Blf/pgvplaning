@@ -15,8 +15,7 @@ import {
 import { HeroProMax } from '@/components/ui/hero-pro-max';
 import { Link } from '@/i18n/routing';
 
-// Section d'accueil visuelle HeroProMax
-
+export default function HomePage() {
   const features = [
     {
       icon: Calendar,

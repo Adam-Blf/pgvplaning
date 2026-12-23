@@ -2,6 +2,20 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- The app builds again: the navigation shell and the home page had lost lines of code, which
+  had blocked every Vercel deployment. The shell is back to its last working version.
+- `framer-motion`, used by the home page, is now declared as a dependency.
+- The settings link on the exports page and the iCal route match the current Next.js types.
+
+### Security
+
+- Removed a Firebase service account file from the repository and its history.
+- Compatible npm updates, no critical advisory left.
+
 ## [18.0.0] - 2026-10-07
 
 First tagged release. Latest changes:
