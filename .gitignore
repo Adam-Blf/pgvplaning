@@ -136,3 +136,7 @@ generate_pdf.py
 /public/workbox-*.js
 /public/sw.js.map
 /public/workbox-*.js.map
+
+# service account keys
+firebase-admin*.json
+*service-account*.json
