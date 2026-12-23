@@ -10,6 +10,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
   had blocked every Vercel deployment. The shell is back to its last working version.
 - `framer-motion`, used by the home page, is now declared as a dependency.
 - The settings link on the exports page and the iCal route match the current Next.js types.
+- The home page no longer shows a personal portfolio banner.
 
 ### Security
 
